@@ -1,0 +1,88 @@
+.animated-underline {
+  &,
+  &:hover,
+  &:active,
+  &:visited,
+  &:focus {
+    position: relative;
+    text-decoration: none;
+    transition: all 0.1s ease;
+  }
+  &,
+  &:visited {
+    &:not(.no-decoration)::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      background-color: currentColor;
+      bottom: -1px;
+      display: block;
+      height: 1px;
+      width: 0;
+      transition: all 0.2s ease;
+    }
+  }
+  &:not(.no-active).active::before,
+  &:not(.no-active),
+  &.active,
+  &:hover::before,
+  &:active::before,
+  &:focus::before {
+    width: 100%;
+  }
+}
+
+.zadeable {
+  visibility: hidden;
+  opacity: 0;
+  transform: scale(0.95);
+  transition: all 200ms ease-in-out;
+  &.opened,
+  &.toggled,
+  &.selected {
+    visibility: visible;
+    opacity: 1;
+    transform: scale(1);
+  }
+  &-xl {
+    @include breakpoint(xl) {
+      visibility: hidden;
+      opacity: 0;
+      transform: scale(0.95);
+      transition: all 200ms ease-in-out;
+      &.opened,
+      &.toggled,
+      &.selected {
+        visibility: visible;
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+  }
+}
+
+.fadeable {
+  visibility: hidden;
+  opacity: 0;
+  transition: all 200ms ease-in-out;
+  &.opened,
+  &.toggled,
+  &.selected {
+    visibility: visible;
+    opacity: 1;
+    transform: scale(1);
+  }
+  &-xl {
+    @include breakpoint(xl) {
+      visibility: hidden;
+      opacity: 0;
+      transition: all 200ms ease-in-out;
+      &.opened,
+      &.toggled,
+      &.selected {
+        visibility: visible;
+        opacity: 1;
+      }
+    }
+  }
+}

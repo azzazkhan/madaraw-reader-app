@@ -1,8 +1,11 @@
-// Fonts
-@import url('https://fonts.googleapis.com/css?family=Nunito');
+// Core files
+@import "partials/variables";
+@import "partials/function";
+@import "partials/mixins";
 
-// Variables
-@import 'variables';
+// Utilities
+@import "partials/animation";
+@import "partials/utils";
 
-// Bootstrap
-@import '~bootstrap/scss/bootstrap';
+// Main styles
+@import "partials/global";

@@ -1,0 +1,179 @@
+:root {
+  --color-primary: $primary;
+}
+
+.animated-underline,
+.animated-underline:hover,
+.animated-underline:active,
+.animated-underline:visited,
+.animated-underline:focus {
+  position: relative;
+  text-decoration: none;
+  transition: all 0.1s ease;
+}
+
+.animated-underline:not(.no-decoration)::before,
+.animated-underline:visited:not(.no-decoration)::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  background-color: currentColor;
+  bottom: -1px;
+  display: block;
+  height: 1px;
+  width: 0;
+  transition: all 0.2s ease;
+}
+
+.animated-underline:not(.no-active).active::before,
+.animated-underline:not(.no-active),
+.animated-underline.active,
+.animated-underline:hover::before,
+.animated-underline:active::before,
+.animated-underline:focus::before {
+  width: 100%;
+}
+
+.zadeable {
+  visibility: hidden;
+  opacity: 0;
+  transform: scale(0.95);
+  transition: all 200ms ease-in-out;
+}
+
+.zadeable.opened,
+.zadeable.toggled,
+.zadeable.selected {
+  visibility: visible;
+  opacity: 1;
+  transform: scale(1);
+}
+
+@media screen and (min-width: 1200px) {
+  .zadeable-xl {
+    visibility: hidden;
+    opacity: 0;
+    transform: scale(0.95);
+    transition: all 200ms ease-in-out;
+  }
+
+  .zadeable-xl.opened,
+  .zadeable-xl.toggled,
+  .zadeable-xl.selected {
+    visibility: visible;
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.fadeable {
+  visibility: hidden;
+  opacity: 0;
+  transition: all 200ms ease-in-out;
+}
+
+.fadeable.opened,
+.fadeable.toggled,
+.fadeable.selected {
+  visibility: visible;
+  opacity: 1;
+  transform: scale(1);
+}
+
+@media screen and (min-width: 1200px) {
+  .fadeable-xl {
+    visibility: hidden;
+    opacity: 0;
+    transition: all 200ms ease-in-out;
+  }
+
+  .fadeable-xl.opened,
+  .fadeable-xl.toggled,
+  .fadeable-xl.selected {
+    visibility: visible;
+    opacity: 1;
+  }
+}
+
+/* .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+} */
+
+.no-select {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+.no-scroll {
+  overflow: hidden !important;
+}
+
+.no-scroll-x {
+  overflow-x: hidden !important;
+}
+
+.no-scroll-y {
+  overflow-y: hidden !important;
+}
+
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bg-blur {
+  -webkit-backdrop-filter: blur(4px);
+          backdrop-filter: blur(4px);
+}
+
+.bg-blur-slight {
+  -webkit-backdrop-filter: blur(1.5px);
+          backdrop-filter: blur(1.5px);
+}
+
+.bg-blur-light {
+  -webkit-backdrop-filter: blur(3px);
+          backdrop-filter: blur(3px);
+}
+
+.bg-blur-medium {
+  -webkit-backdrop-filter: blur(6px);
+          backdrop-filter: blur(6px);
+}
+
+.bg-blur-strong {
+  -webkit-backdrop-filter: blur(10px);
+          backdrop-filter: blur(10px);
+}
+
+.border {
+  border-color: unset;
+}
+
+body {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none !important;
+}
+
+header .sub-header {
+  background-color: #5c26cf;
+}
+
+

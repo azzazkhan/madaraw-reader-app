@@ -1,0 +1,22 @@
+{
+  "short_name": "MadaRaw",
+  "name": "MadaRaw",
+  "description": "Home to manga and anime",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/?src=pwa",
+  "display": "standalone",
+  "scope": "/",
+  "background_color": "#FFFFFF",
+  "theme_color": "#2BDD5D"
+}

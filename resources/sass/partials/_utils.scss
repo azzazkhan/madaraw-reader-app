@@ -1,0 +1,59 @@
+// Screen reader only
+/* .sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+} */
+
+// Prevent text selection
+.no-select {
+  -webkit-touch-callout: none; // iOS Safari
+  -webkit-user-select: none; // Safari
+  -khtml-user-select: none; // Konqueror HTML
+  -moz-user-select: none; // Old versions of Firefox
+  -ms-user-select: none; // Internet Explorer/Edge
+  // Non-prefixed version, currently supported by Chrome, Edge, Opera and Firefox
+  user-select: none;
+}
+
+.no-scroll {
+  overflow: hidden !important;
+  &-x {
+    overflow-x: hidden !important;
+  }
+  &-y {
+    overflow-y: hidden !important;
+  }
+}
+
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bg-blur {
+  &-slight {
+    backdrop-filter: blur(1.5px);
+  }
+  &-light {
+    backdrop-filter: blur(3px);
+  }
+  &-medium {
+    backdrop-filter: blur(6px);
+  }
+  &-strong {
+    backdrop-filter: blur(10px);
+  }
+  backdrop-filter: blur(4px);
+}
+
+.border {
+  border-color: unset;
+}
