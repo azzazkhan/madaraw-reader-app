@@ -7,6 +7,7 @@ jQuery(function($) {
       e.preventDefault();
       $(this)
         .parent()
+        .toggleClass("opened")
         .find("> .zadeable")
         .toggleClass("opened");
     }

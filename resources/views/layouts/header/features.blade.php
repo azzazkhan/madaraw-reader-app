@@ -16,7 +16,7 @@
           array( "icon" => "moon", "text" => "Dark Mode", "active" => true ),
           array( "icon" => "font", "text" => "Adjust Size" ),
         );
-        $activeClass = "bg-indigo-700 text-white dark:bg-white dark:text-black";
+        $activeClass = "bg-indigo-700 text-white hover:bg-indigo-700 dark:bg-white dark:text-black";
       ?>
       @foreach ($features as $feature)
         <div class="flex items-center justify-between py-2 px-3 mx-auto space-x-2.5 max-w-max hover:bg-gray-200 rounded-full transition-colors cursor-pointer {{ isset($feature["active"]) ? $activeClass : null }}">

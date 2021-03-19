@@ -185,10 +185,6 @@ a {
   text-decoration: none !important;
 }
 
-header .sub-header {
-  background-color: #5c26cf;
-}
-
 *::-webkit-scrollbar {
   width: 8px;
 }
@@ -208,6 +204,14 @@ header .sub-header {
 *::-webkit-scrollbar-thumb {
   background-color: rgba(0, 0, 0, 0.3);
   border-radius: 50px;
+}
+
+header nav .menu-item.has-children.opened > a .chevron {
+  transform: rotate(180deg);
+}
+
+header .sub-header {
+  background-color: #5c26cf;
 }
 
 

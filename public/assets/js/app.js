@@ -1966,7 +1966,7 @@ var jQuery = __webpack_require__(/*! jquery */ "./node_modules/jquery/dist/jquer
 jQuery(function ($) {
   $("header nav .menu-item.has-children > a, header .settings-icon > a").on("click", function (e) {
     e.preventDefault();
-    $(this).parent().find("> .zadeable").toggleClass("opened");
+    $(this).parent().toggleClass("opened").find("> .zadeable").toggleClass("opened");
   });
 });
 
