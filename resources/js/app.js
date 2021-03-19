@@ -40,3 +40,4 @@ const app = new Vue({
 });
 
 require("./jquery");
+require("./swiper");

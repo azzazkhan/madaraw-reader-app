@@ -9,7 +9,7 @@
   $margins = "px-" . ( isset( $marginx ) ?
                      (int) $marginx : "52");
   $categories = array(
-    "Action", "Adult", "Adventure", "Comedy", "Cooking", "Doujinshi", "Drama", "Ecchi", "Fantasy", "Gender Bender", "Harem", "Historical", "Horror", "Isekai", "Josie", "Ladies", "Manhua", "Manhwa", "Martial Arts", "Mecha", "Medical", "Mystery", "One Shot", "Psychological", "Romance", "School Life", "Sci Fi", "Seinen", "Shoujo", "Shoujo AI", "Shounen", "Shounen AI", "Slice of Life", "Smut", "Sports", "Supernatural", "Tragedy", "Webtoons", "Yaoi", "Yuri"
+    "Action", "Adult", "Adventure", "Comedy", "Cooking", "Doujinshi", "Drama", "Ecchi", "Fantasy", "Harem", "Historical", "Horror", "Isekai", "Josie", "Ladies", "Manhua", "Manhwa", "Mecha", "Medical", "Mystery", "One Shot", "Psychological", "Romance", "School Life", "Sci Fi", "Seinen", "Shoujo", "Shoujo AI", "Shounen", "Shounen AI", "Slice of Life", "Smut", "Sports", "Supernatural", "Tragedy", "Webtoons", "Yaoi", "Yuri"
   );
 ?><!doctype html>
 <html lang="{{ str_replace("_", "-", app()->getLocale()) }}">

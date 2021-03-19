@@ -133,6 +133,12 @@
   align-items: center;
 }
 
+.inline-flex-center {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+
 .bg-blur {
   -webkit-backdrop-filter: blur(4px);
           backdrop-filter: blur(4px);
@@ -162,6 +168,13 @@
   border-color: unset;
 }
 
+.abs-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
 body {
   font-family: "Lato", sans-serif;
   font-weight: 400;
@@ -174,6 +187,27 @@ a {
 
 header .sub-header {
   background-color: #5c26cf;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+}
+
+*::-webkit-scrollbar-button {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+*::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+  border: 0;
+  box-shadow: none;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: rgba(0, 0, 0, 0.3);
+  border-radius: 50px;
 }
 
 
