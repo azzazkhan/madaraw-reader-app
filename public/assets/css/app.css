@@ -215,8 +215,4 @@ header nav .menu-item.has-children.opened > a .chevron {
   transform: rotate(180deg);
 }
 
-header .sub-header {
-  background-color: #5c26cf;
-}
-
 

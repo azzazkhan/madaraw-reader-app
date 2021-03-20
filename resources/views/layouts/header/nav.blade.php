@@ -17,7 +17,7 @@
               <span class="block text-center text-gray-400">Nothing was found :(</span>
             @else
               @foreach (array_slice($link, 0, 7) as $sub_label => $sub_link)
-                <a href="{{ $sub_link }}" class="block px-3 font-bold hover:text-indigo-700">{{ $sub_label }}</a>
+                <a href="{{ $sub_link }}" class="block px-3 font-bold hover:text-purple-800">{{ $sub_label }}</a>
               @endforeach
             @endif
           </div>

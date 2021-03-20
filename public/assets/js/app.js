@@ -1987,10 +1987,6 @@ var nav_categories = new swiper__WEBPACK_IMPORTED_MODULE_0__.default("#header_ca
   direction: "horizontal",
   loop: false,
   pagination: false,
-  navigation: {
-    nextEl: "#header_categories_slider .swiper-button-next",
-    prevEl: "#header_categories_slider .swiper-button-prev"
-  },
   scrollbar: false,
   freeMode: true,
   longSwipes: false,
