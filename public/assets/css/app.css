@@ -175,6 +175,11 @@
   transform: translate(-50%, -50%);
 }
 
+* {
+  box-sizing: border-box;
+  outline: none !important;
+}
+
 body {
   font-family: "Lato", sans-serif;
   font-weight: 400;

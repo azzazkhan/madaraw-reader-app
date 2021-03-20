@@ -1983,6 +1983,7 @@ __webpack_require__.r(__webpack_exports__);
 /* harmony import */ var swiper__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(/*! swiper */ "./node_modules/swiper/esm/components/core/core-class.js");
 
 var nav_categories = new swiper__WEBPACK_IMPORTED_MODULE_0__.default("#header_categories_slider", {
+  slidesPerView: "auto",
   direction: "horizontal",
   loop: false,
   pagination: false,
@@ -1993,7 +1994,9 @@ var nav_categories = new swiper__WEBPACK_IMPORTED_MODULE_0__.default("#header_ca
   scrollbar: false,
   freeMode: true,
   longSwipes: false,
-  spaceBetween: 5
+  spaceBetween: 5,
+  simulateTouch: true,
+  grabCursor: false
 });
 
 /***/ }),

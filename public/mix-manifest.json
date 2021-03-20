@@ -1,8 +1,8 @@
 {
     "/assets/js/app.js": "/assets/js/app.js",
-    "/assets/css/app.css": "/assets/css/app.css",
     "/assets/css/animate.css": "/assets/css/animate.css",
     "/assets/css/fontawesome.css": "/assets/css/fontawesome.css",
     "/assets/css/bootstrap.css": "/assets/css/bootstrap.css",
+    "/assets/css/app.css": "/assets/css/app.css",
     "/assets/css/tailwind.css": "/assets/css/tailwind.css"
 }

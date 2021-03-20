@@ -1,6 +1,6 @@
 <div class="flex items-center justify-end space-x-2">
   <form action="/results" method="get" class="relative">
-    <input type="text" name="search_query" class="w-64 h-10 pl-3 pr-12 border-2 rounded-full focus:border-indigo-600 focus:outline-none" id="header_search_box" value="{{ @old("search_query") }}" placeholder="Type manga title and press enter">
+    <input type="text" name="search_query" class="w-64 h-10 pl-3 pr-12 border-2 rounded-full focus:border-indigo-600" id="header_search_box" value="{{ @old("search_query") }}" placeholder="Type manga title and press enter">
     <button type="submit" class="absolute top-0 right-0 w-10 h-10 rounded-full flex-center hover:bg-indigo-600 hover:text-white">
       <i class="fas fa-search" aria-hidden="true"></i>
     </button>
@@ -10,16 +10,16 @@
     <a class="w-10 h-10 text-xl text-black rounded-full hover:bg-gray-300 hover:text-black flex-center" role="button" title="Settings">
       <i class="fas fa-cog" aria-hidden="true"></i>
     </a>
-    <div class="absolute right-0 p-2 pb-3 space-y-1 text-base font-bold bg-white border zadeable w-44 rounded-xl" style="top: calc(100% + 2px);">
+    <div class="absolute right-0 px-2 py-3 space-y-1 text-base font-bold bg-white border shadow-sm zadeable w-44 rounded-xl" style="top: calc(100% + 2px);">
       <?php
         $features = array(
-          array( "icon" => "moon", "text" => "Dark Mode", "active" => true ),
+          array( "icon" => "moon", "text" => "Dark Mode", "active" => false ),
           array( "icon" => "font", "text" => "Adjust Size" ),
         );
         $activeClass = "bg-indigo-700 text-white hover:bg-indigo-700 dark:bg-white dark:text-black";
       ?>
       @foreach ($features as $feature)
-        <div class="flex items-center justify-between py-2 px-3 mx-auto space-x-2.5 max-w-max hover:bg-gray-200 rounded-full transition-colors cursor-pointer {{ isset($feature["active"]) ? $activeClass : null }}">
+        <div class="flex items-center justify-between py-2 px-3 mx-auto space-x-2.5 max-w-max hover:bg-gray-200 rounded-full transition-colors cursor-pointer {{ isset($feature["active"]) && $feature["active"] == true ? $activeClass : null }}">
           <i class="text-lg fas fa-{{ $feature["icon"] }}" aria-hidden="true"></i>
           <span>{{ $feature["text"] }}</span>
         </div>
