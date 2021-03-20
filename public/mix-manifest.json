@@ -4,5 +4,8 @@
     "/assets/css/fontawesome.css": "/assets/css/fontawesome.css",
     "/assets/css/bootstrap.css": "/assets/css/bootstrap.css",
     "/assets/css/app.css": "/assets/css/app.css",
-    "/assets/css/tailwind.css": "/assets/css/tailwind.css"
+    "/assets/css/tailwind.css": "/assets/css/tailwind.css",
+    "/assets/css/owl.theme.green.css": "/assets/css/owl.theme.green.css",
+    "/assets/css/owl.theme.default.css": "/assets/css/owl.theme.default.css",
+    "/assets/css/owl.carousel.css": "/assets/css/owl.carousel.css"
 }

@@ -31892,6 +31892,45 @@ var __WEBPACK_AMD_DEFINE_RESULT__;/**
 
 /***/ }),
 
+/***/ "./resources/sass/owl.carousel.scss":
+/*!******************************************!*\
+  !*** ./resources/sass/owl.carousel.scss ***!
+  \******************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+// extracted by mini-css-extract-plugin
+
+
+/***/ }),
+
+/***/ "./resources/sass/owl.theme.default.scss":
+/*!***********************************************!*\
+  !*** ./resources/sass/owl.theme.default.scss ***!
+  \***********************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+// extracted by mini-css-extract-plugin
+
+
+/***/ }),
+
+/***/ "./resources/sass/owl.theme.green.scss":
+/*!*********************************************!*\
+  !*** ./resources/sass/owl.theme.green.scss ***!
+  \*********************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+// extracted by mini-css-extract-plugin
+
+
+/***/ }),
+
 /***/ "./resources/css/tailwind.css":
 /*!************************************!*\
   !*** ./resources/css/tailwind.css ***!
@@ -49935,7 +49974,10 @@ webpackContext.id = "./resources/js sync recursive \\.vue$/";
 /******/ 			"assets/css/fontawesome": 0,
 /******/ 			"assets/css/bootstrap": 0,
 /******/ 			"assets/css/app": 0,
-/******/ 			"assets/css/tailwind": 0
+/******/ 			"assets/css/tailwind": 0,
+/******/ 			"assets/css/owl.theme.green": 0,
+/******/ 			"assets/css/owl.theme.default": 0,
+/******/ 			"assets/css/owl.carousel": 0
 /******/ 		};
 /******/ 		
 /******/ 		// no chunk on demand loading
@@ -49983,12 +50025,15 @@ webpackContext.id = "./resources/js sync recursive \\.vue$/";
 /******/ 	// startup
 /******/ 	// Load entry module and return exports
 /******/ 	// This entry module depends on other loaded chunks and execution need to be delayed
-/******/ 	__webpack_require__.O(undefined, ["assets/css/animate","assets/css/fontawesome","assets/css/bootstrap","assets/css/app","assets/css/tailwind"], () => (__webpack_require__("./resources/js/app.js")))
-/******/ 	__webpack_require__.O(undefined, ["assets/css/animate","assets/css/fontawesome","assets/css/bootstrap","assets/css/app","assets/css/tailwind"], () => (__webpack_require__("./resources/sass/app.scss")))
-/******/ 	__webpack_require__.O(undefined, ["assets/css/animate","assets/css/fontawesome","assets/css/bootstrap","assets/css/app","assets/css/tailwind"], () => (__webpack_require__("./resources/sass/bootstrap.scss")))
-/******/ 	__webpack_require__.O(undefined, ["assets/css/animate","assets/css/fontawesome","assets/css/bootstrap","assets/css/app","assets/css/tailwind"], () => (__webpack_require__("./resources/sass/fontawesome.scss")))
-/******/ 	__webpack_require__.O(undefined, ["assets/css/animate","assets/css/fontawesome","assets/css/bootstrap","assets/css/app","assets/css/tailwind"], () => (__webpack_require__("./resources/sass/animate.scss")))
-/******/ 	var __webpack_exports__ = __webpack_require__.O(undefined, ["assets/css/animate","assets/css/fontawesome","assets/css/bootstrap","assets/css/app","assets/css/tailwind"], () => (__webpack_require__("./resources/css/tailwind.css")))
+/******/ 	__webpack_require__.O(undefined, ["assets/css/animate","assets/css/fontawesome","assets/css/bootstrap","assets/css/app","assets/css/tailwind","assets/css/owl.theme.green","assets/css/owl.theme.default","assets/css/owl.carousel"], () => (__webpack_require__("./resources/js/app.js")))
+/******/ 	__webpack_require__.O(undefined, ["assets/css/animate","assets/css/fontawesome","assets/css/bootstrap","assets/css/app","assets/css/tailwind","assets/css/owl.theme.green","assets/css/owl.theme.default","assets/css/owl.carousel"], () => (__webpack_require__("./resources/sass/app.scss")))
+/******/ 	__webpack_require__.O(undefined, ["assets/css/animate","assets/css/fontawesome","assets/css/bootstrap","assets/css/app","assets/css/tailwind","assets/css/owl.theme.green","assets/css/owl.theme.default","assets/css/owl.carousel"], () => (__webpack_require__("./resources/sass/bootstrap.scss")))
+/******/ 	__webpack_require__.O(undefined, ["assets/css/animate","assets/css/fontawesome","assets/css/bootstrap","assets/css/app","assets/css/tailwind","assets/css/owl.theme.green","assets/css/owl.theme.default","assets/css/owl.carousel"], () => (__webpack_require__("./resources/sass/fontawesome.scss")))
+/******/ 	__webpack_require__.O(undefined, ["assets/css/animate","assets/css/fontawesome","assets/css/bootstrap","assets/css/app","assets/css/tailwind","assets/css/owl.theme.green","assets/css/owl.theme.default","assets/css/owl.carousel"], () => (__webpack_require__("./resources/sass/animate.scss")))
+/******/ 	__webpack_require__.O(undefined, ["assets/css/animate","assets/css/fontawesome","assets/css/bootstrap","assets/css/app","assets/css/tailwind","assets/css/owl.theme.green","assets/css/owl.theme.default","assets/css/owl.carousel"], () => (__webpack_require__("./resources/sass/owl.carousel.scss")))
+/******/ 	__webpack_require__.O(undefined, ["assets/css/animate","assets/css/fontawesome","assets/css/bootstrap","assets/css/app","assets/css/tailwind","assets/css/owl.theme.green","assets/css/owl.theme.default","assets/css/owl.carousel"], () => (__webpack_require__("./resources/sass/owl.theme.default.scss")))
+/******/ 	__webpack_require__.O(undefined, ["assets/css/animate","assets/css/fontawesome","assets/css/bootstrap","assets/css/app","assets/css/tailwind","assets/css/owl.theme.green","assets/css/owl.theme.default","assets/css/owl.carousel"], () => (__webpack_require__("./resources/sass/owl.theme.green.scss")))
+/******/ 	var __webpack_exports__ = __webpack_require__.O(undefined, ["assets/css/animate","assets/css/fontawesome","assets/css/bootstrap","assets/css/app","assets/css/tailwind","assets/css/owl.theme.green","assets/css/owl.theme.default","assets/css/owl.carousel"], () => (__webpack_require__("./resources/css/tailwind.css")))
 /******/ 	__webpack_exports__ = __webpack_require__.O(__webpack_exports__);
 /******/ 	
 /******/ })()
