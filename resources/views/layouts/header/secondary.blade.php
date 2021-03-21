@@ -1,4 +1,4 @@
-<div class="flex items-center justify-start overflow-hidden text-white bg-purple-800 shadow h-14 sub-header">
+<div class="flex items-center justify-start px-4 overflow-hidden text-white bg-purple-700 shadow h-14 sub-header">
   <div class="relative swiper-container" id="header_categories_slider">
     <div class="flex flex-nowrap swiper-wrapper">
       @foreach ($categories as $category)
