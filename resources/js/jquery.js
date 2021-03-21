@@ -12,4 +12,10 @@ jQuery(function($) {
         .toggleClass("opened");
     }
   );
+  $("#featured_home_slider").owlCarousel({
+    items: 1,
+    loop: true,
+    autoplay: true,
+    autoplayHoverPause: true
+  });
 });
