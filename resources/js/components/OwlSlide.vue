@@ -23,7 +23,7 @@ export default {
   name: "home-featured-slide",
   props: {
     image: String,
-    classes: { type: Array || String, default: () => [] },
+    classes: { type: [Array, String], default: () => [] },
     blurBackground: Boolean,
   },
 };
