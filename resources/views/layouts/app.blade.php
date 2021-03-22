@@ -16,18 +16,11 @@
 @include("layouts.head")
 <body>
   <div id="app">
-    @if ( $has_header )
-      <header>
-        @include("layouts.header.primary")
-        @if ($has_secondary_header)
-          @include("layouts.header.secondary")
-        @endif
-      </header>
-    @endif
+    @if ( $has_header ) @include("layouts.header.header") @endif
     <main>
       @yield("content")
     </main>
-    @if ( $has_footer ) @include("layouts.footer") @endif
+    @if ( $has_footer ) @include("layouts.footer.main") @endif
   </div>
   <script src="{{ asset("assets/js/app.js") }}" defer></script>
   @yield("scripts")
