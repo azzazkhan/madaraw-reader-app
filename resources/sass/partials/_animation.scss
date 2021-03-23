@@ -59,6 +59,21 @@
       }
     }
   }
+  &-lg {
+    @include breakpoint(lg) {
+      visibility: hidden;
+      opacity: 0;
+      transform: scale(0.95);
+      transition: all 200ms ease-in-out;
+      &.opened,
+      &.toggled,
+      &.selected {
+        visibility: visible;
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+  }
 }
 
 .fadeable {

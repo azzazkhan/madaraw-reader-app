@@ -1,8 +1,30 @@
 header {
-  nav .menu-item.has-children.opened > a .chevron {
-    transform: rotate(180deg);
+  nav {
+    @include breakpoint(lg) {
+      padding: 0 !important;
+      box-shadow: none !important;
+      & > ul {
+        margin-top: 0 !important;
+      }
+    }
+    .menu-item.has-children {
+      &.opened > a .chevron {
+        transform: rotate(180deg);
+      }
+      @include breakpoint(lg) {
+        & > .zadeable {
+          top: calc(100% + 5px);
+          max-height: 300px;
+        }
+      }
+    }
   }
-  // .sub-header {
-  //   background-color: $primary;
-  // }
+  @include breakpoint-below(lg) {
+    .dropdown-menu {
+      display: none !important;
+      &.opened {
+        display: block !important;
+      }
+    }
+  }
 }

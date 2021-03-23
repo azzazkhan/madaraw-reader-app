@@ -14,7 +14,7 @@
 ?><!doctype html>
 <html lang="{{ str_replace("_", "-", app()->getLocale()) }}">
 @include("layouts.head")
-<body>
+<body class="no-scroll">
   <div id="app">
     @if ( $has_header ) @include("layouts.header.header") @endif
     <main>

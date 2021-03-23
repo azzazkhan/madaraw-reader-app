@@ -1,6 +1,17 @@
 const jQuery = require("jquery");
 
 jQuery(function($) {
+  function toggleConditionalAnchorClass(
+    elem,
+    { is, normal = "", active = "" }
+  ) {
+    if (!elem.is(is)) return;
+    if (!elem.hasClass("opened")) [normal, active] = [active, normal];
+    elem
+      .find(">a")
+      .removeClass(normal)
+      .addClass(active);
+  }
   $("header nav .menu-item.has-children > a, header .settings-icon > a").on(
     "click",
     function(e) {
@@ -8,23 +19,20 @@ jQuery(function($) {
       const parent = $(this).parent();
       parent
         .toggleClass("opened")
-        .find("> .zadeable")
+        .find("> .zadeable, > .zadeable-xl")
         .toggleClass("opened");
-      if (parent.is(".menu-item.has-children")) {
-        const normal_classes = "hover:bg-gray-200 hover:text-black";
-        const active_classes =
-          "bg-purple-700 hover:bg-purple-700 text-white hover:text-white";
-        if (!parent.hasClass("opened"))
-          parent
-            .find(" > a")
-            .removeClass(active_classes)
-            .addClass(normal_classes);
-        else
-          parent
-            .find(" > a")
-            .removeClass(normal_classes)
-            .addClass(active_classes);
-      }
+
+      toggleConditionalAnchorClass(parent, {
+        is: ".menu-item.has-children",
+        normal: "hover:bg-gray-200 hover:text-black",
+        active: "bg-purple-700 hover:bg-purple-700 text-white hover:text-white"
+      });
+
+      toggleConditionalAnchorClass(parent, {
+        is: ".settings-icon",
+        normal: "",
+        active: "bg-gray-300"
+      });
     }
   );
 });

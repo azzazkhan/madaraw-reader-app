@@ -1,9 +1,9 @@
 // Breakpoints
-$sm: 512px;
-$md: 786px;
-$lg: 992px;
-$xl: 1200px;
-$xxl: 1500px;
+$sm: 640px;
+$md: 768px;
+$lg: 1024;
+$xl: 1280px;
+$xxl: 1536px;
 
 @mixin breakpoint($size: lg) {
   @if $size == sm {

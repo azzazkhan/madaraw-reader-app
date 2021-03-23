@@ -83,4 +83,12 @@
   &-newline {
     flex-basis: 100%;
   }
+  &-sameline {
+    flex-basis: auto !important;
+  }
+  @include breakpoint(lg) {
+    &-sameline-lg {
+      flex-basis: auto !important;
+    }
+  }
 }
