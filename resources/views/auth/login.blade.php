@@ -1,5 +1,5 @@
 <?php
-  $title = "Welcome back";
+  $title = 'Welcome back';
   $no_header = $no_footer = true;
   $body_classes = 'font-titillium';
 ?>
@@ -40,7 +40,10 @@
             <a href="{{ route('password.request') }}" class="font-bold text-indigo-600" tabindex="4">Forgot your password?</a>
           @endif
         </div>
-        <button type="submit" class="w-full h-10 mt-6 font-semibold text-gray-200 transition-colors bg-indigo-600 rounded-md cursor-pointer hover:bg-indigo-500 flex-center" tabindex="5">Sign in</button>
+        <div class="flex items-center mt-6 space-x-4 justify-bewteen">
+          <a href="{{ route('register') }}" class="w-full h-10 font-semibold text-indigo-500 transition-colors rounded-md cursor-pointer flex-center hover:bg-gray-200" tabindex="5">Join us</a>
+          <button type="submit" class="w-full h-10 font-semibold text-gray-200 transition-colors bg-indigo-600 rounded-md cursor-pointer hover:bg-indigo-500 flex-center" tabindex="5">Sign in</button>
+        </div>
         <div class="flex items-center justify-between my-6">
           <div class="flex-1 h-px bg-gray-300"></div>
           <span class="px-2 text-gray-400 -mt-0.5">or continue with</span>
