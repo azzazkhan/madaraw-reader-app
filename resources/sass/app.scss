@@ -1,12 +1,14 @@
 // Core files
-@import "partials/variables";
-@import "partials/function";
-@import "partials/mixins";
+@import 'partials/variables';
+@import 'partials/function';
+@import 'partials/mixins';
 
 // Utilities
-@import "partials/animation";
-@import "partials/utils";
+@import 'partials/animation';
+@import 'partials/utils';
 
 // Main styles
-@import "partials/global";
-@import "components/header";
+@import 'partials/global';
+@import 'partials/form';
+@import 'partials/checkbox';
+@import 'components/header';

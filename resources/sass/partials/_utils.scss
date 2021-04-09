@@ -32,11 +32,6 @@
   }
 }
 
-.flex-center {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
 .inline-flex-center {
   display: inline-flex;
   justify-content: center;
@@ -59,9 +54,10 @@
   backdrop-filter: blur(4px);
 }
 
-.border {
-  border-color: unset;
-}
+// Used with Bootstrap CSS
+// .border {
+//   border-color: unset;
+// }
 
 .abs-center {
   position: absolute;
@@ -86,9 +82,20 @@
   &-sameline {
     flex-basis: auto !important;
   }
+  &-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
   @include breakpoint(lg) {
     &-sameline-lg {
       flex-basis: auto !important;
     }
+  }
+}
+
+.font {
+  &-titillium {
+    font-family: 'Titillium Web', sans-serif;
   }
 }
