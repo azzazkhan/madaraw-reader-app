@@ -5,6 +5,10 @@
 ?>
 @extends('layouts.app')
 
+@section('styles')
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Titillium+Web:400,600" />
+@endsection
+
 @section('content')
   <div class="flex-col w-full min-h-screen bg-gray-100 flex-center bg-danger">
     <div class="flex-1 w-full p-8 px-4 md:px-8 bg-white shadow-lg sm:w-2/3 sm:flex-grow-0 sm:rounded-lg md:w-1/2 lg:w-5/12 xl:w-[29%] 2xl:max-w-[400px]">
@@ -12,14 +16,17 @@
         <div class="mb-5 space-y-4">
           <?php
             $fields = array(
-              array('key' => 'username', 'name' => 'user', 'label' => 'Email address', 'type' => 'email', 'autofocus' => true),
+              array('key' => 'fullname', 'name' => 'name', 'label' => 'Full name'),
+              array('key' => 'email', 'name' => 'email', 'label' => 'Email address', 'type' => 'email'),
+              array('key' => 'username', 'name' => 'name', 'label' => 'Full name'),
               array('key' => 'password', 'name' => 'pass', 'label' => 'Password', 'type' => 'password'),
             );
+            $error_classes = 'border-2 border-red-500 stateful-input warning-red'
           ?>
           @foreach ($fields as $field)
           <fieldset>
             <label for="login_{{ $field['key'] }}" class="font-semibold text-gray-600">{{ $field['label'] }}</label>
-            <input type="{{ $field['type'] ?? 'text' }}" name="{{ $field['name'] }}" class="block w-full px-4 mt-1 transition-colors @error($field['key']) border-2 border-red-500 stateful-input warning-red @else border border-gray-300 focus:border-2 focus:border-indigo-500 @enderror rounded-md h-9" id="login_{{ $field['key'] }}" value="{{ @old($field['key']) }}" required>
+            <input type="{{ $field['type'] ?? 'text' }}" name="{{ $field['name'] }}" class="block w-full px-4 mt-1 transition-colors @error($field['key']) {{ $error_classes }} @else border border-gray-300 focus:border-2 focus:border-indigo-500 @enderror rounded-md h-9" id="login_{{ $field['key'] }}" value="{{ @old($field['key']) }}" required>
             @error($field['key'])
               <span class="text-sm font-semibold text-red-500">
                 {{ $messages }}
@@ -57,7 +64,7 @@
             array( 'name' => 'github', 'color' => '333333' ),
           ); ?>
           @foreach ($providers as $provider)
-            <button class="flex-1 text-xl text-gray-500 border border-gray-300 rounded h-9 flex-center"
+            <button class="flex-1 text-xl text-gray-500 border border-gray-300 rounded hover:bg-gray-200 h-9 flex-center"
               {!! isset( $provider['color'] ) ? sprintf('style="color: #%s;"', $provider['color']) : '' !!}>
               <i class="fab fa-{{ $provider['name'] }}" aria-hidden="true"></i>
             </button>
