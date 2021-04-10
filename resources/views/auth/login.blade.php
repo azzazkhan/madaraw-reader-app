@@ -16,21 +16,23 @@
         <div class="mb-5 space-y-4">
           <?php
             $fields = array(
-              array('key' => 'fullname', 'name' => 'name', 'label' => 'Full name'),
               array('key' => 'email', 'name' => 'email', 'label' => 'Email address', 'type' => 'email'),
-              array('key' => 'username', 'name' => 'name', 'label' => 'Full name'),
-              array('key' => 'password', 'name' => 'pass', 'label' => 'Password', 'type' => 'password'),
+              array('key' => 'password', 'name' => 'password', 'label' => 'Password', 'type' => 'password'),
             );
             $error_classes = 'border-2 border-red-500 stateful-input warning-red'
           ?>
           @foreach ($fields as $field)
           <fieldset>
             <label for="login_{{ $field['key'] }}" class="font-semibold text-gray-600">{{ $field['label'] }}</label>
-            <input type="{{ $field['type'] ?? 'text' }}" name="{{ $field['name'] }}" class="block w-full px-4 mt-1 transition-colors @error($field['key']) {{ $error_classes }} @else border border-gray-300 focus:border-2 focus:border-indigo-500 @enderror rounded-md h-9" id="login_{{ $field['key'] }}" value="{{ @old($field['key']) }}" required>
+            <input type="{{ $field['type'] ?? 'text' }}" name="{{ $field['name'] }}" class="block w-full px-4 mt-1 transition-colors @error($field['key']) {{ $error_classes }} @else border border-gray-300 focus:border-2 focus:border-indigo-500 @enderror rounded-md h-9 {{ implode(' ', $field['classes'] ?? []) }}" id="login_{{ $field['key'] }}" value="{{ @old($field['key']) }}" required>
             @error($field['key'])
               <span class="text-sm font-semibold text-red-500">
                 {{ $messages }}
               </span>
+            @else
+              @if ( isset($field['help_text']) )
+                <span class="text-xs font-semibold text-gray-500">{!! $field['help_text'] !!}</span>
+              @endif
             @enderror
           </fieldset>
           @endforeach
@@ -51,25 +53,7 @@
           <a href="{{ route('register') }}" class="w-full h-10 font-semibold text-indigo-500 transition-colors rounded-md cursor-pointer flex-center hover:bg-gray-200" tabindex="5">Join us</a>
           <button type="submit" class="w-full h-10 font-semibold text-gray-200 transition-colors bg-indigo-600 rounded-md cursor-pointer hover:bg-indigo-500 flex-center" tabindex="5">Sign in</button>
         </div>
-        <div class="flex items-center justify-between my-6">
-          <div class="flex-1 h-px bg-gray-300"></div>
-          <span class="px-2 text-gray-400 -mt-0.5">or continue with</span>
-          <div class="flex-1 h-px bg-gray-300"></div>
-        </div>
-        <div class="flex justify-between space-x-4">
-          <?php $providers = array(
-            array( 'name' => 'facebook', 'color' => '3B5998' ),
-            array( 'name' => 'twitter', 'color' => '1DA1F2' ),
-            array( 'name' => 'apple', 'color' => '000000' ),
-            array( 'name' => 'github', 'color' => '333333' ),
-          ); ?>
-          @foreach ($providers as $provider)
-            <button class="flex-1 text-xl text-gray-500 border border-gray-300 rounded hover:bg-gray-200 h-9 flex-center"
-              {!! isset( $provider['color'] ) ? sprintf('style="color: #%s;"', $provider['color']) : '' !!}>
-              <i class="fab fa-{{ $provider['name'] }}" aria-hidden="true"></i>
-            </button>
-          @endforeach
-        </div>
+        @include('auth.social-provider')
       </form>
     </div>
   </div>

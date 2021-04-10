@@ -11,7 +11,7 @@
   $body_class = isset( $body_classes ) ?
                 is_array( $body_classes ) ? $body_classes : explode( ' ', $body_classes )
                 : array();
-  array_push( $body_class, 'no-scroll' );
+  array_push( $body_class, 'no-scroll-x' );
   $categories = array(
     "Action", "Adult", "Adventure", "Comedy", "Cooking", "Doujinshi", "Drama", "Ecchi", "Fantasy", "Harem", "Historical", "Horror", "Isekai", "Josie", "Ladies", "Manhua", "Manhwa", "Mecha", "Medical", "Mystery", "One Shot", "Psychological", "Romance", "School Life", "Sci Fi", "Seinen", "Shoujo", "Shoujo AI", "Shounen", "Shounen AI", "Slice of Life", "Smut", "Sports", "Supernatural", "Tragedy", "Webtoons", "Yaoi", "Yuri"
   );
