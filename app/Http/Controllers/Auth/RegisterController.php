@@ -50,7 +50,7 @@ class RegisterController extends Controller
     protected function validator(array $data)
     {
         return Validator::make($data, [
-            'name' => ['required', 'string', 'min:3', 'max:20'],
+            'name' => ['required', 'string', 'min:3', 'max:20', 'regex:/^[A-Za-z\s]{3,20}$/'],
             // Can start with underscore/letter, contain at least one letter
             'username' => ['required', 'string', 'min:3', 'max:15', 'unique:users', 'regex:/^(?=.*[a-z])[a-z_][a-z0-9_]{2,14}$/'],
             'email' => ['required', 'string', 'email', 'max:100', 'unique:users'],
