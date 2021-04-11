@@ -19,7 +19,6 @@ mix
   .sass('resources/sass/app.scss', 'public/assets/css')
 
 mix
-  .sass('resources/sass/bootstrap.scss', 'public/assets/css')
   .sass('resources/sass/fontawesome.scss', 'public/assets/css')
   .sass('resources/sass/animate.scss', 'public/assets/css')
 

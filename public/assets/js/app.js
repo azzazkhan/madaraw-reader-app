@@ -11075,36 +11075,10 @@ return jQuery;
 
 /***/ }),
 
-/***/ "./resources/css/tailwind.css":
-/*!************************************!*\
-  !*** ./resources/css/tailwind.css ***!
-  \************************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-// extracted by mini-css-extract-plugin
-
-
-/***/ }),
-
 /***/ "./resources/sass/app.scss":
 /*!*********************************!*\
   !*** ./resources/sass/app.scss ***!
   \*********************************/
-/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
-
-"use strict";
-__webpack_require__.r(__webpack_exports__);
-// extracted by mini-css-extract-plugin
-
-
-/***/ }),
-
-/***/ "./resources/sass/bootstrap.scss":
-/*!***************************************!*\
-  !*** ./resources/sass/bootstrap.scss ***!
-  \***************************************/
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
 "use strict";
@@ -11131,6 +11105,19 @@ __webpack_require__.r(__webpack_exports__);
 /*!*************************************!*\
   !*** ./resources/sass/animate.scss ***!
   \*************************************/
+/***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+
+"use strict";
+__webpack_require__.r(__webpack_exports__);
+// extracted by mini-css-extract-plugin
+
+
+/***/ }),
+
+/***/ "./resources/css/tailwind.css":
+/*!************************************!*\
+  !*** ./resources/css/tailwind.css ***!
+  \************************************/
 /***/ ((__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
 
 "use strict";
@@ -25377,11 +25364,10 @@ webpackContext.id = "./resources/js sync recursive \\.vue$/";
 /******/ 		// [resolve, reject, Promise] = chunk loading, 0 = chunk loaded
 /******/ 		var installedChunks = {
 /******/ 			"/assets/js/app": 0,
+/******/ 			"assets/css/tailwind": 0,
 /******/ 			"assets/css/animate": 0,
 /******/ 			"assets/css/fontawesome": 0,
-/******/ 			"assets/css/bootstrap": 0,
-/******/ 			"assets/css/app": 0,
-/******/ 			"assets/css/tailwind": 0
+/******/ 			"assets/css/app": 0
 /******/ 		};
 /******/ 		
 /******/ 		// no chunk on demand loading
@@ -25429,12 +25415,11 @@ webpackContext.id = "./resources/js sync recursive \\.vue$/";
 /******/ 	// startup
 /******/ 	// Load entry module and return exports
 /******/ 	// This entry module depends on other loaded chunks and execution need to be delayed
-/******/ 	__webpack_require__.O(undefined, ["assets/css/animate","assets/css/fontawesome","assets/css/bootstrap","assets/css/app","assets/css/tailwind"], () => (__webpack_require__("./resources/js/app.js")))
-/******/ 	__webpack_require__.O(undefined, ["assets/css/animate","assets/css/fontawesome","assets/css/bootstrap","assets/css/app","assets/css/tailwind"], () => (__webpack_require__("./resources/sass/app.scss")))
-/******/ 	__webpack_require__.O(undefined, ["assets/css/animate","assets/css/fontawesome","assets/css/bootstrap","assets/css/app","assets/css/tailwind"], () => (__webpack_require__("./resources/sass/bootstrap.scss")))
-/******/ 	__webpack_require__.O(undefined, ["assets/css/animate","assets/css/fontawesome","assets/css/bootstrap","assets/css/app","assets/css/tailwind"], () => (__webpack_require__("./resources/sass/fontawesome.scss")))
-/******/ 	__webpack_require__.O(undefined, ["assets/css/animate","assets/css/fontawesome","assets/css/bootstrap","assets/css/app","assets/css/tailwind"], () => (__webpack_require__("./resources/sass/animate.scss")))
-/******/ 	var __webpack_exports__ = __webpack_require__.O(undefined, ["assets/css/animate","assets/css/fontawesome","assets/css/bootstrap","assets/css/app","assets/css/tailwind"], () => (__webpack_require__("./resources/css/tailwind.css")))
+/******/ 	__webpack_require__.O(undefined, ["assets/css/tailwind","assets/css/animate","assets/css/fontawesome","assets/css/app"], () => (__webpack_require__("./resources/js/app.js")))
+/******/ 	__webpack_require__.O(undefined, ["assets/css/tailwind","assets/css/animate","assets/css/fontawesome","assets/css/app"], () => (__webpack_require__("./resources/sass/app.scss")))
+/******/ 	__webpack_require__.O(undefined, ["assets/css/tailwind","assets/css/animate","assets/css/fontawesome","assets/css/app"], () => (__webpack_require__("./resources/sass/fontawesome.scss")))
+/******/ 	__webpack_require__.O(undefined, ["assets/css/tailwind","assets/css/animate","assets/css/fontawesome","assets/css/app"], () => (__webpack_require__("./resources/sass/animate.scss")))
+/******/ 	var __webpack_exports__ = __webpack_require__.O(undefined, ["assets/css/tailwind","assets/css/animate","assets/css/fontawesome","assets/css/app"], () => (__webpack_require__("./resources/css/tailwind.css")))
 /******/ 	__webpack_exports__ = __webpack_require__.O(__webpack_exports__);
 /******/ 	
 /******/ })()

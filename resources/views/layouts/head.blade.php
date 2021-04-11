@@ -12,11 +12,11 @@
   {{-- <link rel="apple-touch-icon" sizes="180x180" href="/touch-icon.png" /> --}}
   {{-- <link rel="apple-touch-icon-precomposed" sizes="180x180" href="/touch-icon.png" /> --}}
   <link rel="dns-prefetch" href="//fonts.gstatic.com">
-  <link href="https://fonts.googleapis.com/css?family=Lato:400,bold" rel="stylesheet" media="all" />
+  <link href="https://fonts.googleapis.com/css?family=Lato:400,bold|Exo+2:500,600,700" rel="stylesheet" media="all" />
   <link href="{{ asset("assets/css/bootstrap.css") }}" rel="stylesheet" media="all" />
   <link href="{{ asset("assets/css/tailwind.css") }}" rel="stylesheet" media="all" />
   <link href="{{ asset("assets/css/fontawesome.css") }}" rel="stylesheet" media="all" />
   <link href="{{ asset("assets/css/animate.css") }}" rel="stylesheet" media="all" />
   <link href="{{ asset("assets/css/app.css") }}" rel="stylesheet" media="all" />
-@yield("styles")
+@yield('styles')
 </head>

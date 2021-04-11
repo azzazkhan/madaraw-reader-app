@@ -1,7 +1,7 @@
 <ul class="flex flex-col items-stretch justify-between space-y-2 overflow-y-auto lg:overflow-hidden lg:max-w-max lg:flex-row lg:items-center lg:mt-0 lg:space-y-0 lg:space-x-2">
   <div class="w-full h-3 lg:w-0 lg:h-0"></div>
   @foreach ($nav_links as $label => $link)
-    <?php $item_link = is_array( $link ) ? "#" : $link ?>
+    <?php $item_link = is_array( $link ) ? '#' : $link ?>
     <li class="menu-item inline-block @if (is_array( $link )) relative has-children @endif">
       <a href="{{ $item_link }}" class="h-10 px-2.5 text-base font-bold rounded-lg flex justify-between items-center hover:bg-gray-200 hover:text-black">
         {{ $label }}
