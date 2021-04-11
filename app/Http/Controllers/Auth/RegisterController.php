@@ -55,6 +55,7 @@ class RegisterController extends Controller
             'username' => ['required', 'string', 'min:3', 'max:15', 'unique:users', 'regex:/^(?=.*[a-z])[a-z_][a-z0-9_]{2,14}$/'],
             'email' => ['required', 'string', 'email', 'max:100', 'unique:users'],
             'password' => ['required', 'string', 'min:8', 'max:30'],
+            'newsletter' => ['boolean'] // Can be either present or not
         ]);
     }
 
@@ -66,11 +67,28 @@ class RegisterController extends Controller
      */
     protected function create(array $data)
     {
-        return User::create([
+        $row = [
             'name' => $data['name'],
             'username' => $data['username'],
             'email' => $data['email'],
             'password' => Hash::make($data['password']),
-        ]);
+        ];
+
+        $user = User::create($row);
+
+        if (isset($data['newsletter']) && (bool) $data['newsletter'] == true)
+            $user->meta()->create([
+                'key' => 'newsletter',
+                'value' => true
+            ]);
+
+        return $user;
+
+        // return User::create([
+        //     'name' => $data['name'],
+        //     'username' => $data['username'],
+        //     'email' => $data['email'],
+        //     'password' => Hash::make($data['password']),
+        // ]);
     }
 }

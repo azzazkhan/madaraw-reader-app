@@ -23,7 +23,23 @@ class UserMeta extends Model
      * @var array
      */
     protected $fillable = [
+        'key',
+        'value',
         'user_id',
+    ];
+
+    /**
+     * The attributes that should be cast to native types.
+     *
+     * @var array
+     */
+    protected $casts = [
+        /**
+         * Cast JSON data to associative array
+         *
+         * @link https://laravel.com/docs/8.x/eloquent-mutators#array-and-json-casting
+         */
+        'value' => 'array',
     ];
 
     public function user()

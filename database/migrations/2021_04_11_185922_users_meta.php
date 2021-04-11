@@ -1,13 +1,12 @@
 <?php
 
+use App\Models\User;
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;
-use App\Models\User;
 
-class CreateUsersMetaTable extends Migration
+class UsersMeta extends Migration
 {
-
     /**
      * Run the migrations.
      *
@@ -22,9 +21,10 @@ class CreateUsersMetaTable extends Migration
             $table->foreignIdFor(User::class, 'user_id');
             $table->timestamps();
 
-            // Create a compound index to prevent creation of duplicate meta for same user
+            // Create a compound index to prevent duplicate entries
             $table->unique(['key', 'user_id']);
-            $table->index('user_id'); // Index for foreign key
+            // Index for foreign keys
+            $table->index('user_id');
         });
     }
 
@@ -35,6 +35,6 @@ class CreateUsersMetaTable extends Migration
      */
     public function down()
     {
-        Schema::dropIfExists('users_meta');
+        //
     }
 }

@@ -24,16 +24,29 @@
           @foreach ($fields as $field)
           <fieldset>
             <label for="login_{{ $field['key'] }}" class="font-semibold text-gray-600">{{ $field['label'] }}</label>
-            <input type="{{ $field['type'] ?? 'text' }}" name="{{ $field['name'] }}" class="block w-full px-4 mt-1 transition-colors @error($field['key']) {{ $error_classes }} @else border border-gray-300 focus:border-2 focus:border-indigo-500 @enderror rounded-md h-9 {{ implode(' ', $field['classes'] ?? []) }}" id="login_{{ $field['key'] }}" value="{{ @old($field['key']) }}" required>
+            <input
+              type="{{ $field['type'] ?? 'text' }}"
+              name="{{ $field['name'] ?? sprintf('undefined_field_%d', rand(1, 1000)) }}"
+              class="block w-full px-4 mt-1 transition-colors @error($field['key']) {{ $error_classes }} @else border border-gray-300 focus:border-2 focus:border-indigo-500 @enderror rounded-md h-9 {{
+                isset($field['classes']) ?
+                  is_array($field['classes']) ? implode(' ', $field['classes']) : $field['classes']
+                : ''
+              }}"
+              id="login_{{ $field['key'] }}"
+              value="{{ @old($field['key']) }}"
+              {!! isset( $field['min'] ) ? sprintf('minlength="%s"', (string) $field['min']) : '' !!}
+              {!! isset( $field['max'] ) ? sprintf('maxlength="%s"', (string) $field['max']) : '' !!}
+              {!! isset( $field['required'] ) ? 'required' : '' !!}
+            >
             @error($field['key'])
               <span class="text-sm font-semibold text-red-500">
-                {{ $messages }}
+                {{ $message }}
               </span>
             @else
-              @if ( isset($field['help_text']) )
-                <span class="text-xs font-semibold text-gray-500">{!! $field['help_text'] !!}</span>
-              @endif
             @enderror
+            @if ( isset($field['help_text']) )
+              <span class="block mt-1 text-xs font-semibold text-gray-500">{!! $field['help_text'] !!}</span>
+            @endif
           </fieldset>
           @endforeach
         </div>
