@@ -8,7 +8,7 @@
 ?>
 
 <div class="lg:col-span-2 xl:col-span-1">
-  <h3 class="mb-5 text-xl font-semibold tracking-wide uppercase 2xl:text-3xl">Recent Posts</h3>
+  <h3 class="mb-5 text-2xl font-semibold tracking-wide uppercase 2xl:text-3xl">Recent Posts</h3>
   <div class="flex flex-col space-y-1">
     @foreach ($posts as $post)
       <article class="relative flex p-3 space-x-3 overflow-hidden cursor-pointer select-none rounded-xl hover:bg-gray-700 max-w-[420px] z-[2]">

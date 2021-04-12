@@ -1,5 +1,5 @@
 <div class="sm:w-4/5 md:w-full">
-  <h3 class="mb-5 text-xl font-semibold tracking-wide uppercase 2xl:text-3xl">
+  <h3 class="mb-5 text-2xl font-semibold tracking-wide uppercase 2xl:text-3xl">
     Useful Links
   </h3>
   <div class="flex flex-col space-y-1.5 2xl:space-y-2">

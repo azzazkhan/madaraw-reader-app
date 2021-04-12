@@ -1,5 +1,9 @@
 {
   "files.exclude": {
     "vendor/": true
-  }
+  },
+  "cSpell.words": [
+    "Authenticatable",
+    "encrypter"
+  ]
 }

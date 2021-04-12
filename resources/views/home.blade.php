@@ -1,3 +1,11 @@
+<?php
+  $full_title = sprintf(
+    '%s%s', config('app.name'),
+    config('app.description')
+      ? sprintf(' &mdash; %s', config('app.description'))
+      : ''
+  );
+?>
 @extends('layouts.app')
 @section('styles')
   <link rel="stylesheet" href="{{ asset("assets/css/owl.carousel.css") }}" />

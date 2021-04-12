@@ -2,6 +2,8 @@
   $page_title = isset( $title ) ?
                 sprintf("%s &mdash; %s", $title, config("app.name")) :
                 config("app.name");
+  $page_title = isset( $full_title ) && is_string( $full_title ) &&
+                !empty( $full_title ) ? $full_title : $page_title;
   $has_header = ! (isset($no_header) && (bool) $no_header == true);
   $has_secondary_header = ! (isset($no_header_sec) && (bool) $no_header_sec == true);
   $has_footer = ! (isset($no_footer) && (bool) $no_footer == true);
