@@ -47,6 +47,8 @@ class RouteServiceProvider extends ServiceProvider
                 ->namespace($this->namespace)
                 ->group(base_path('routes/web.php'));
         });
+
+        Route::pattern('username', '^(?=.*[a-z])[a-z_][a-z0-9_]{2,14}$');
     }
 
     /**
