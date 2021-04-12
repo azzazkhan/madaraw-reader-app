@@ -3,7 +3,7 @@
   $auth_route_config = [
     'route' => route('login'),
     'fields' => [
-      'email' => [ 'name' => 'email', 'label' => 'Email address', 'type' => 'email', 'required' => true ],
+      'username' => [ 'name' => 'username', 'label' => 'Email or username', 'required' => true ],
       'password' => [ 'name' => 'password', 'label' => 'Password', 'type' => 'password', 'required' => true ],
     ]
   ];
