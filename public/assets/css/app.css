@@ -260,9 +260,16 @@ h6,
   font-family: "Exo 2", sans-serif;
 }
 
-.font-admin,
 .font-titillium {
   font-family: "Titillium Web", sans-serif;
+}
+
+.font-admin {
+  font-family: "Source Sans Pro", sans-serif;
+}
+
+.font-noto-sans-jp {
+  font-family: "Noto Sans JP", sans-serif;
 }
 
 .stateful-input {
@@ -483,6 +490,10 @@ header nav .menu-item.has-children.opened > a .chevron {
   header .dropdown-menu.opened {
     display: block !important;
   }
+}
+
+.sidebar .profile-tile .dropdown.opened {
+  display: block;
 }
 
 

@@ -1,7 +1,7 @@
-const jQuery = require("jquery");
+const jQuery = require('jquery')
 
 jQuery(function($) {
-  function toggleConditionalAnchorClass(
+  /* function toggleConditionalAnchorClass(
     elem,
     { is, normal = "", active = "" }
   ) {
@@ -34,5 +34,10 @@ jQuery(function($) {
         active: "bg-gray-300"
       });
     }
-  );
-});
+  ); */
+  $('[data-toggle="dropdown"]').on('click', function(e) {
+    const target = $($(this).attr('data-target')).eq(0)
+    // Self call function (if target is valid element)
+    target && (() => target.toggleClass('opened'))(e.preventDefault())
+  })
+})

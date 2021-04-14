@@ -7,7 +7,5 @@ use App\Http\Controllers\HomeController;
 Route::get("/", [HomeController::class, 'index'])->name('home');
 Auth::routes();
 Route::middleware(['auth', 'is_admin'])->group(function () {
-    Route::get('admin', function () {
-        return 'Only admins are allowed!';
-    });
+    Route::view('admin', 'admin.index');
 });

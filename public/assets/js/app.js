@@ -147,37 +147,44 @@ __webpack_require__(/*! ./jquery */ "./resources/js/jquery.js");
 var jQuery = __webpack_require__(/*! jquery */ "./node_modules/jquery/dist/jquery.js");
 
 jQuery(function ($) {
-  function toggleConditionalAnchorClass(elem, _ref) {
-    var is = _ref.is,
-        _ref$normal = _ref.normal,
-        normal = _ref$normal === void 0 ? "" : _ref$normal,
-        _ref$active = _ref.active,
-        active = _ref$active === void 0 ? "" : _ref$active;
+  /* function toggleConditionalAnchorClass(
+    elem,
+    { is, normal = "", active = "" }
+  ) {
     if (!elem.is(is)) return;
-
-    if (!elem.hasClass("opened")) {
-      var _ref2 = [active, normal];
-      normal = _ref2[0];
-      active = _ref2[1];
-    }
-
-    elem.find(">a").removeClass(normal).addClass(active);
+    if (!elem.hasClass("opened")) [normal, active] = [active, normal];
+    elem
+      .find(">a")
+      .removeClass(normal)
+      .addClass(active);
   }
+  $("header nav .menu-item.has-children > a, header .settings-icon > a").on(
+    "click",
+    function(e) {
+      e.preventDefault();
+      const parent = $(this).parent();
+      parent
+        .toggleClass("opened")
+        .find("> .zadeable, > .zadeable-xl")
+        .toggleClass("opened");
+       toggleConditionalAnchorClass(parent, {
+        is: ".menu-item.has-children",
+        normal: "hover:bg-gray-200 hover:text-black",
+        active: "bg-purple-700 hover:bg-purple-700 text-white hover:text-white"
+      });
+       toggleConditionalAnchorClass(parent, {
+        is: ".settings-icon",
+        normal: "",
+        active: "bg-gray-300"
+      });
+    }
+  ); */
+  $('[data-toggle="dropdown"]').on('click', function (e) {
+    var target = $($(this).attr('data-target')).eq(0); // Self call function (if target is valid element)
 
-  $("header nav .menu-item.has-children > a, header .settings-icon > a").on("click", function (e) {
-    e.preventDefault();
-    var parent = $(this).parent();
-    parent.toggleClass("opened").find("> .zadeable, > .zadeable-xl").toggleClass("opened");
-    toggleConditionalAnchorClass(parent, {
-      is: ".menu-item.has-children",
-      normal: "hover:bg-gray-200 hover:text-black",
-      active: "bg-purple-700 hover:bg-purple-700 text-white hover:text-white"
-    });
-    toggleConditionalAnchorClass(parent, {
-      is: ".settings-icon",
-      normal: "",
-      active: "bg-gray-300"
-    });
+    target && function () {
+      return target.toggleClass('opened');
+    }(e.preventDefault());
   });
 });
 

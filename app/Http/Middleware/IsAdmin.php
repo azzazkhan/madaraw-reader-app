@@ -20,6 +20,6 @@ class IsAdmin
         if (Auth::check() && Auth::user()->role === 'admin')
             return $next($request);
 
-        redirect(null, 302);
+        return response('Unauthorized!', 401);
     }
 }

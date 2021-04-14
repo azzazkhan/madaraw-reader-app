@@ -83,6 +83,11 @@ class LoginController extends Controller
         //     return $this->sendLoginResponse($request);
         // }
 
+        /**
+         * Copied from the following blog post
+         *
+         * @link https://www.itsolutionstuff.com/post/laravel-6-auth-login-with-username-or-email-tutorialexample.html
+         */
         if (Auth::attempt([$column => $username, 'password' => $password], $request->filled('remember')))
             return $this->sendLoginResponse($request);
 
