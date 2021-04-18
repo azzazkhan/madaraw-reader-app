@@ -5,12 +5,13 @@
       ? sprintf(' &mdash; %s', config('app.description'))
       : ''
   );
+  $no_header = $no_footer = true;
 ?>
 @extends('layouts.app')
-@section('styles')
+{{-- @section('styles')
   <link rel="stylesheet" href="{{ asset("assets/css/owl.carousel.css") }}" />
   <link rel="stylesheet" href="{{ asset("assets/css/owl.theme.default.css") }}" />
-@endsection
+@endsection --}}
 @section('content')
   {{-- <owl-carousel>
     @for ($i = 0; $i < 2; $i++)

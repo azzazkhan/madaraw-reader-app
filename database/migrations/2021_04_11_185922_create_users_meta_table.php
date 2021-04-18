@@ -1,11 +1,10 @@
 <?php
 
-use App\Models\User;
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;
 
-class UsersMeta extends Migration
+class CreateUsersMetaTable extends Migration
 {
     /**
      * Run the migrations.
@@ -16,15 +15,15 @@ class UsersMeta extends Migration
     {
         Schema::create('users_meta', function (Blueprint $table) {
             $table->id();
-            $table->string('key');
-            $table->json('value')->nullable();
-            $table->foreignIdFor(User::class, 'user_id');
+            $table->string('meta_key');
+            $table->json('meta_value')->nullable();
+            $table->unsignedBigInteger('user_id');
             $table->timestamps();
 
             // Create a compound index to prevent duplicate entries
-            $table->unique(['key', 'user_id']);
+            $table->unique(['meta_key', 'user_id']);
             // Index for foreign keys
-            $table->index('user_id');
+            $table->foreign('user_id')->references('id')->on('users');
         });
     }
 

@@ -79,8 +79,8 @@ class RegisterController extends Controller
 
         if (isset($data['newsletter']) && (bool) $data['newsletter'] === true)
             $user->meta()->create([
-                'key' => 'newsletter',
-                'value' => true
+                'meta_key' => 'newsletter',
+                'meta_value' => true
             ]);
 
         return $user;
