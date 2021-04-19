@@ -17,22 +17,10 @@ class UserMeta extends Model
      */
     protected $table = 'users_meta';
 
-    /**
-     * The attributes that are mass assignable.
-     *
-     * @var array
-     */
     protected $fillable = [
-        'key',
-        'value',
-        'user_id',
+        'key', 'value'
     ];
 
-    /**
-     * The attributes that should be cast to native types.
-     *
-     * @var array
-     */
     protected $casts = [
         /**
          * Cast JSON data to associative array

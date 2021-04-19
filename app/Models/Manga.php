@@ -16,7 +16,7 @@ class Manga extends Model
      */
     protected $fillable = [
         'title', 'slug', 'description', 'summary', 'completed',
-        'posted_by', 'author', 'assets', 'last_modified'
+        'thumbnail', 'posted_by', 'author', 'views', 'last_modified'
     ];
 
     /**
@@ -34,17 +34,17 @@ class Manga extends Model
      * @var array
      */
     protected $casts = [
-        'assets' => 'array',
+        'completed' => 'boolean',
         'last_modified' => 'datetime',
     ];
 
     public function chapters()
     {
-        return $this->hasMany(Chapter::class, 'manga_id');
+        return $this->hasMany(Chapter::class);
     }
 
     public function categories()
     {
-        return $this->belongsToMany(Category::class, 'manga_categories', 'manga_id', 'category_id');
+        return $this->belongsToMany(Category::class, 'manga_categories');
     }
 }

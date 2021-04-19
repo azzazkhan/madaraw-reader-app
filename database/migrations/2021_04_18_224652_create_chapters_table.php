@@ -20,7 +20,7 @@ class CreateChaptersTable extends Migration
             //? Should chapters have their own views?
             //? $table->bigInteger('views')->default(0);
             $table->json('images')->nullable();
-            $table->integer('images_count')->default(0);
+            $table->integer('image_count')->default(0);
             $table->timestamps();
 
             // Index for foreign keys

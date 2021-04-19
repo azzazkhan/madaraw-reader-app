@@ -8,4 +8,17 @@ use Illuminate\Database\Eloquent\Model;
 class Chapter extends Model
 {
     use HasFactory;
+
+    protected $fillable = [
+        'chapter_no', 'images', 'images_count'
+    ];
+
+    protected $casts = [
+        'images' => 'array'
+    ];
+
+    public function manga()
+    {
+        return $this->belongsTo(Manga::class);
+    }
 }
