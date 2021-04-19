@@ -68,19 +68,17 @@ class RegisterController extends Controller
      */
     protected function create(array $data)
     {
-        $row = [
+        $user = User::create([
             'name' => $data['name'],
             'username' => $data['username'],
             'email' => $data['email'],
             'password' => Hash::make($data['password']),
-        ];
+        ]);
 
-        $user = User::create($row);
-
-        if (isset($data['newsletter']) && (bool) $data['newsletter'] === true)
+        if ($data['newsletter'] ?? false)
             $user->meta()->create([
                 'meta_key' => 'newsletter',
-                'meta_value' => true
+                'meta_value' => ['subscribed' => true]
             ]);
 
         return $user;

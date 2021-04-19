@@ -18,7 +18,7 @@ class UserMeta extends Model
     protected $table = 'users_meta';
 
     protected $fillable = [
-        'key', 'value'
+        'meta_key', 'meta_value'
     ];
 
     protected $casts = [
@@ -27,7 +27,7 @@ class UserMeta extends Model
          *
          * @link https://laravel.com/docs/8.x/eloquent-mutators#array-and-json-casting
          */
-        'value' => 'array',
+        'meta_value' => 'array',
     ];
 
     public function user()
