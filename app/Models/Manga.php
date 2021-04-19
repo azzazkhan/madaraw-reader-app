@@ -37,4 +37,14 @@ class Manga extends Model
         'assets' => 'array',
         'last_modified' => 'datetime',
     ];
+
+    public function chapters()
+    {
+        return $this->hasMany(Chapter::class, 'manga_id');
+    }
+
+    public function categories()
+    {
+        return $this->belongsToMany(Category::class, 'manga_categories', 'manga_id', 'category_id');
+    }
 }

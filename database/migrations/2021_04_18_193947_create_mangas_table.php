@@ -20,17 +20,17 @@ class CreateMangasTable extends Migration
             $table->string('slug', 100)->unique();
             // Likes      - Stored in pivot (Many-to-Many)
             // Categories - Stored in pivot (Many-to-Many)
-            $table->text('description')->nullable();
-            $table->text('summary')->nullable();
+            $table->string('description')->nullable();
+            $table->string('summary')->nullable();
             $table->boolean('completed')->default(false);
+            $table->string('thumbnail')->nullable();
             $table->unsignedBigInteger('posted_by');
             $table->unsignedBigInteger('author')->nullable(); // Original author
             // TODO: Make sure to search, it is useful for storing child count in SQL?
             //! $table->unsignedInteger('chapters_count')->default(0);
             $table->bigInteger('views')->default(0);
-            $table->json('assets')->nullable();
             // Updates when new chapter is added/removed
-            $table->timestamp('last_modified')->default(date('Y-m-d H:i:s', time()));
+            $table->timestamp('last_modified')->nullable();
             $table->timestamps(); // Handles created/updated at
 
             // Index for foreign keys

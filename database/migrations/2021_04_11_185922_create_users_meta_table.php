@@ -34,6 +34,6 @@ class CreateUsersMetaTable extends Migration
      */
     public function down()
     {
-        //
+        Schema::dropIfExists('users_meta');
     }
 }

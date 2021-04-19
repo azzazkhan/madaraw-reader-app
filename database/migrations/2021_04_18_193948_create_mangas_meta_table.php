@@ -1,10 +1,11 @@
 <?php
 
+use App\Models\User;
 use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;
 
-class CreateChaptersTable extends Migration
+class CreateMangasMetaTable extends Migration
 {
     /**
      * Run the migrations.
@@ -13,14 +14,12 @@ class CreateChaptersTable extends Migration
      */
     public function up()
     {
-        Schema::create('chapters', function (Blueprint $table) {
+        Schema::create('mangas_meta', function (Blueprint $table) {
             $table->id();
             $table->unsignedBigInteger('manga_id');
-            $table->integer('chapter_no');
-            $table->bigInteger('views')->default(0);
-            $table->json('images')->default([]);
-            $table->integer('images_count')->default(0);
-            $table->timestamps();
+            $table->string('meta_key');
+            $table->json('meta_value')->nullable();
+            $table->timestamps(); // Handles created/updated at
 
             // Index for foreign keys
             $table->foreign('manga_id')->references('id')->on('mangas');
@@ -34,6 +33,6 @@ class CreateChaptersTable extends Migration
      */
     public function down()
     {
-        Schema::dropIfExists('chapters');
+        Schema::dropIfExists('mangas_meta');
     }
 }

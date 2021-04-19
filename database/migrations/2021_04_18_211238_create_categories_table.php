@@ -18,7 +18,11 @@ class CreateCategoriesTable extends Migration
             $table->string('name', 60);
             $table->string('slug', 60);
             $table->string('description')->nullable();
+            //? Uncomment these to enable nested categories
+            // $table->unsignedBigInteger('parent')->nullable();
             $table->timestamps();
+
+            // $table->foreign('parent')->references('id')->on('categories');
         });
     }
 
