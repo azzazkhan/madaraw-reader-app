@@ -15,7 +15,7 @@ class Manga extends Model
      * @var array
      */
     protected $fillable = [
-        'title', 'slug', 'description', 'summary', 'completed',
+        'title', 'slug', 'description', 'summary', 'completed', 'languages',
         'thumbnail', 'posted_by', 'author', 'views', 'last_modified'
     ];
 
@@ -35,7 +35,8 @@ class Manga extends Model
      */
     protected $casts = [
         'completed' => 'boolean',
-        'last_modified' => 'datetime',
+        'languages' => 'array',
+        'last_modified' => 'datetime'
     ];
 
     public function chapters()

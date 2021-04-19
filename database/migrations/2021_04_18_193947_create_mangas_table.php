@@ -26,8 +26,9 @@ class CreateMangasTable extends Migration
             $table->string('thumbnail')->nullable();
             $table->unsignedBigInteger('posted_by');
             $table->unsignedBigInteger('author')->nullable(); // Original author
+            $table->json('languages')->nullable();
             // TODO: Make sure to search, it is useful for storing child count in SQL?
-            //! $table->unsignedInteger('chapters_count')->default(0);
+            $table->unsignedInteger('chapters_count')->default(0);
             $table->bigInteger('views')->default(0);
             // Updates when new chapter is added/removed
             $table->timestamp('last_modified')->nullable();

@@ -10,7 +10,7 @@ class Chapter extends Model
     use HasFactory;
 
     protected $fillable = [
-        'chapter_no', 'images', 'images_count'
+        'title', 'chapter_no', 'images', 'images_count'
     ];
 
     protected $casts = [

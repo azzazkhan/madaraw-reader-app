@@ -16,9 +16,9 @@ class CreateChaptersTable extends Migration
         Schema::create('chapters', function (Blueprint $table) {
             $table->id();
             $table->unsignedBigInteger('manga_id');
+            $table->string('title')->nullable();
             $table->integer('chapter_no');
-            //? Should chapters have their own views?
-            //? $table->bigInteger('views')->default(0);
+            $table->string('language', 20);
             $table->json('images')->nullable();
             $table->integer('image_count')->default(0);
             $table->timestamps();
