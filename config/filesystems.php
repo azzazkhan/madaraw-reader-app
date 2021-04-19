@@ -62,11 +62,11 @@ return [
             'storage_api_uri' => env('GOOGLE_CLOUD_STORAGE_API_URI', null),
             'visibility' => 'public', // public|private
 
-            'cache' => [
-                'store' => 'memcached',
-                'expire' => 600,
-                'prefix' => 'gcp-storage-cache'
-            ]
+            // 'cache' => [
+            //     'store' => 'memcached',
+            //     'expire' => 600,
+            //     'prefix' => 'gcp-storage-cache'
+            // ]
         ]
 
     ],
