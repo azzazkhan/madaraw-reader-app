@@ -669,6 +669,12 @@ video {
 .h-3 {
 	height: 0.75rem;
 }
+.h-20 {
+	height: 5rem;
+}
+.h-28 {
+	height: 7rem;
+}
 .min-h-screen {
 	min-height: 100vh;
 }
@@ -707,6 +713,24 @@ video {
 }
 .w-44 {
 	width: 11rem;
+}
+.w-1\/2 {
+	width: 50%;
+}
+.w-4\/5 {
+	width: 80%;
+}
+.w-3\/4 {
+	width: 75%;
+}
+.w-2\/3 {
+	width: 66.666667%;
+}
+.w-7\/12 {
+	width: 58.333333%;
+}
+.w-2\/12 {
+	width: 16.666667%;
 }
 .max-w-\[420px\] {
 	max-width: 420px;
@@ -954,6 +978,10 @@ video {
 .bg-transparent {
 	background-color: transparent;
 }
+.bg-gray-50 {
+	--tw-bg-opacity: 1;
+	background-color: rgba(249, 250, 251, var(--tw-bg-opacity));
+}
 .bg-opacity-40 {
 	--tw-bg-opacity: 0.4;
 }
@@ -978,6 +1006,12 @@ video {
 }
 .p-4 {
 	padding: 1rem;
+}
+.p-5 {
+	padding: 1.25rem;
+}
+.p-10 {
+	padding: 2.5rem;
 }
 .px-2 {
 	padding-left: 0.5rem;
@@ -1010,6 +1044,14 @@ video {
 .px-2\.5 {
 	padding-left: 0.625rem;
 	padding-right: 0.625rem;
+}
+.py-5 {
+	padding-top: 1.25rem;
+	padding-bottom: 1.25rem;
+}
+.py-10 {
+	padding-top: 2.5rem;
+	padding-bottom: 2.5rem;
 }
 .pl-1 {
 	padding-left: 0.25rem;

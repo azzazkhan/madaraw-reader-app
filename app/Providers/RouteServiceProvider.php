@@ -2,6 +2,7 @@
 
 namespace App\Providers;
 
+use App\Models\Manga;
 use Illuminate\Cache\RateLimiting\Limit;
 use Illuminate\Foundation\Support\Providers\RouteServiceProvider as ServiceProvider;
 use Illuminate\Http\Request;
@@ -49,6 +50,12 @@ class RouteServiceProvider extends ServiceProvider
         });
 
         Route::pattern('username', '^(?=.*[a-z])[a-z_][a-z0-9_]{2,14}$');
+
+        // ID will be passed in admin panel only, otherwise slug will be used
+        Route::bind('manga', function ($value) {
+            $field = is_numeric($value) ? 'id' : 'slug';
+            return Manga::where($field, $value)->firstOrFail();
+        });
     }
 
     /**

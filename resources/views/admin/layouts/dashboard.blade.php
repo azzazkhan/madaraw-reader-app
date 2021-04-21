@@ -1,8 +1,10 @@
 <?php
-  $title = "Admin Panel";
+  $admin_title = isset( $admin_title ) ? $admin_title : "Dashboard";
+  $title =  sprintf('%s &raquo; %s', $admin_title, "Admin");
   $no_header = $no_footer = true;
   $body_classes = 'font-admin admin';
-  $main_classes = 'flex justify-between items-stretch';
+  $root_classes = 'flex justify-between items-stretch';
+  $main_classes = 'flex-1'
 ?>
 
 @extends('layouts.app')

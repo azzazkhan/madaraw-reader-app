@@ -19,6 +19,11 @@
                             is_string($main_classes) ? explode(' ', $main_classes)
                             : $main_classes
                           : [];
+  $root_element_classes = isset($root_classes) &&
+                          (is_array($root_classes) || is_string($root_classes)) ?
+                            is_string($root_classes) ? explode(' ', $root_classes)
+                            : $root_classes
+                          : [];
 ?>
 <!doctype html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
@@ -26,7 +31,15 @@
 <body {!!
   count( $body_class) > 0 ? printf( 'class="%s"', implode( ' ', $body_class ) ) : ''
 !!}>
-  <div id="app">
+  <div id="app" {!!
+        count($root_element_classes) > 0 ?
+          sprintf(
+            'class="%s"',
+            is_array($root_element_classes) ? implode(' ', $root_element_classes)
+            : $root_element_classes
+          )
+        : ''
+      !!}>
     @if ( $has_header )
       <header>
         @include('layouts.header.primary')

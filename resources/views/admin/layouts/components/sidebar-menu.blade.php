@@ -1,10 +1,8 @@
 <?php
   $sidebar_links = [
     'Home' => [ 'icon' => 'home', 'url' => route('admin.dashboard') ],
-    'Create Post' => [ 'icon' => 'document-add', 'url' => route('admin.posts.create') ],
+    'Create Manga' => [ 'icon' => 'document-add', 'url' => route('admin.mangas.create') ],
     'Categories' => [ 'icon' => 'collection', 'url' => '' ],
-    'Comments' => [ 'icon' => 'annotation', 'url' => '' ],
-    'Inbox' => [ 'icon' => 'inbox', 'url' => '' ],
     'Trash Can' => [ 'icon' => 'trash', 'url' => '' ],
     'Edit Theme' => [ 'icon' => 'template', 'url' => '' ],
     'Account' => [ 'icon' => 'user-group', 'url' => '' ],
@@ -14,7 +12,7 @@
   @foreach ($sidebar_links as $label => $params)
     <?php
       $url = isset( $params['url'] ) && !empty( $params['url'] ) ? url( $params['url'] ) : 'javascript:void(0)';
-      $active = false;
+      $active = $url === request()->url();
       ?>
     <a href="{{ $url }}" class="flex items-center px-4 rounded-lg h-11 {{ $active ? 'bg-gray-300' : 'hover:bg-gray-200' }}">
       <div class="mr-3 {{ $active ? 'text-gray-600' : 'text-gray-400' }}">

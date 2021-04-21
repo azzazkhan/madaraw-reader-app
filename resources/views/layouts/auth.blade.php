@@ -20,7 +20,7 @@
               <label for="login_{{ $field_name }}" class="font-semibold text-gray-600">{{ $field_data['label'] }}</label>
               <input
                 type="{{ $field_data['type'] ?? 'text' }}"
-                name="{{ $field_data['name'] ?? sprintf('undefined_field_%d', xrand(1, 1000)) }}"
+                name="{{ $field_data['name'] ?? sprintf('undefined_field_%d', rand(1, 1000)) }}"
                 class="block w-full px-4 mt-1 transition-colors @error($field_name) {{ $auth_input_error_class }} @else border border-gray-300 focus:border-2 focus:border-indigo-500 @enderror rounded-md h-9 {{
                   isset($field_data['classes']) ?
                     is_array($field_data['classes']) ? implode(' ', $field_data['classes']) : $field_data['classes']

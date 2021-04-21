@@ -1,4 +1,4 @@
-<div class="relative -mb-2 profile-tile">
+<div class="relative -mb-2 select-none profile-tile">
   @include('admin.layouts.components.sidebar-profile-dropdown')
   <div class="flex items-center px-3 py-2 rounded-lg cursor-pointer hover:bg-gray-200" data-toggle="dropdown" data-target="#sidebarProfileActionsDropdown">
     <!-- Avatar Wrapper -->
@@ -10,7 +10,7 @@
     </div>
     <!-- /Avatar Wrapper -->
     <!-- User details -->
-    <div class="flex flex-col ml-2.5 -space-y-0.5 select-none">
+    <div class="flex flex-col ml-2.5 -space-y-0.5">
       <span class="flex items-center font-semibold">
         {{ Auth::user()->name }}
         <span class="ml-1 text-green-500" title="Verified">
